@@ -47,7 +47,7 @@ const observer = new IntersectionObserver((entries) => {
 function createParticles() {
   const container = document.querySelector('.hero-particles');
   if (!container) return;
-  for (let i = 0; i < 30; i++) {
+  for (let i = 0; i < 36; i++) {
     const p = document.createElement('div');
     p.className = 'particle';
     p.style.cssText = `

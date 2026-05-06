@@ -40,7 +40,10 @@
   <div class="hero-particles"></div>
   <div class="container">
     <div class="hero-content">
-      <div class="hero-badge">⛏ АО «УК «Кузбассразрезуголь»»</div>
+      <div class="hero-badge">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-1a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v1z"/><path d="M4 17a8 8 0 0 1 8-8 8 8 0 0 1 8 8"/></svg>
+        АО «УК «Кузбассразрезуголь»»
+      </div>
       <h1>Калтанский<br><span>угольный разрез</span></h1>
       <p>Лидер открытой угледобычи Кузбасса с 60-летней историей. Производительность, безопасность, экологическая ответственность.</p>
       <div class="hero-btns">
@@ -80,7 +83,43 @@
   <div class="container">
     <div class="about-grid">
       <div class="about-visual">
-        <div class="about-main-img">⛏️</div>
+        <div class="about-main-img" style="font-size:0;">
+          <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;inset:0;">
+            <defs>
+              <radialGradient id="pitDepth" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="rgba(5,12,35,0.75)"/>
+                <stop offset="100%" stop-color="rgba(5,12,35,0)"/>
+              </radialGradient>
+            </defs>
+            <!-- Quarry bench tiers — filled ellipses giving depth impression -->
+            <ellipse cx="200" cy="272" rx="388" ry="78" fill="rgba(22,104,201,0.07)" stroke="rgba(43,127,224,0.24)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="242" rx="328" ry="64" fill="rgba(22,104,201,0.07)" stroke="rgba(43,127,224,0.21)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="214" rx="268" ry="51" fill="rgba(22,104,201,0.06)" stroke="rgba(43,127,224,0.19)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="188" rx="210" ry="40" fill="rgba(22,104,201,0.06)" stroke="rgba(43,127,224,0.17)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="165" rx="156" ry="30" fill="rgba(22,104,201,0.06)" stroke="rgba(43,127,224,0.15)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="145" rx="106" ry="22" fill="rgba(22,104,201,0.07)" stroke="rgba(43,127,224,0.13)" stroke-width="1.2"/>
+            <ellipse cx="200" cy="130" rx="62"  ry="13" fill="rgba(22,104,201,0.09)" stroke="rgba(43,127,224,0.14)" stroke-width="1"/>
+            <ellipse cx="200" cy="120" rx="28"  ry="7"  fill="rgba(22,104,201,0.12)" stroke="rgba(43,127,224,0.18)" stroke-width="1"/>
+            <!-- Pit floor dark depth -->
+            <ellipse cx="200" cy="120" rx="22" ry="5.5" fill="url(#pitDepth)"/>
+            <!-- Haul roads — dashed radial lines -->
+            <line x1="200" y1="120" x2="38"  y2="248" stroke="rgba(43,127,224,0.20)" stroke-width="1" stroke-dasharray="5,7"/>
+            <line x1="200" y1="120" x2="362" y2="248" stroke="rgba(43,127,224,0.20)" stroke-width="1" stroke-dasharray="5,7"/>
+            <line x1="200" y1="120" x2="200" y2="285" stroke="rgba(43,127,224,0.16)" stroke-width="1" stroke-dasharray="5,7"/>
+            <!-- Depth annotation — right side -->
+            <line x1="368" y1="120" x2="368" y2="272" stroke="rgba(43,127,224,0.28)" stroke-width="0.8" stroke-dasharray="3,4"/>
+            <line x1="363" y1="120" x2="373" y2="120" stroke="rgba(43,127,224,0.38)" stroke-width="1"/>
+            <line x1="363" y1="272" x2="373" y2="272" stroke="rgba(43,127,224,0.38)" stroke-width="1"/>
+            <text x="378" y="200" font-size="9.5" fill="rgba(43,127,224,0.55)" font-family="Inter,Arial,sans-serif" text-anchor="start">310 м</text>
+            <!-- Scale bar — bottom left -->
+            <line x1="24" y1="282" x2="84" y2="282" stroke="rgba(43,127,224,0.35)" stroke-width="1"/>
+            <line x1="24" y1="278" x2="24" y2="286" stroke="rgba(43,127,224,0.35)" stroke-width="1"/>
+            <line x1="84" y1="278" x2="84" y2="286" stroke="rgba(43,127,224,0.35)" stroke-width="1"/>
+            <text x="54" y="294" font-size="8.5" fill="rgba(43,127,224,0.45)" font-family="Inter,Arial,sans-serif" text-anchor="middle">500 м</text>
+            <!-- KUR watermark -->
+            <text x="200" y="100" font-size="52" font-weight="900" fill="rgba(255,255,255,0.04)" text-anchor="middle" font-family="Inter,Arial,sans-serif">КУР</text>
+          </svg>
+        </div>
         <div class="about-badge">
           <div class="about-badge-num">1964</div>
           <div class="about-badge-text">год основания</div>
@@ -91,9 +130,24 @@
         <h2 class="section-title">Надёжный партнёр угольной отрасли России</h2>
         <p class="section-sub">Калтанский угольный разрез — одно из крупнейших открытых угольных предприятий Кузбасса.</p>
         <ul class="feature-list">
-          <li><div class="feature-icon">⚡</div><div>Добыча угля марок Д и ДГ открытым способом с 1964 года. Глубина карьера до 310 м.</div></li>
-          <li><div class="feature-icon">🌍</div><div>Экспорт в страны Азиатско-Тихоокеанского региона. Доля экспорта — 66% от общего объёма.</div></li>
-          <li><div class="feature-icon">🏆</div><div>Сертификаты ISO 14001 и ISO 45001. Лауреат национальных премий угольной отрасли.</div></li>
+          <li>
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div>Добыча угля марок Д и ДГ открытым способом с 1964 года. Глубина карьера до 310 м.</div>
+          </li>
+          <li>
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>Экспорт в страны Азиатско-Тихоокеанского региона. Доля экспорта — 66% от общего объёма.</div>
+          </li>
+          <li>
+            <div class="feature-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6m12 5h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 22v-4m4 4v-4M8 18h8M6 4v8a6 6 0 0 0 12 0V4H6Z"/></svg>
+            </div>
+            <div>Сертификаты ISO 14001 и ISO 45001. Лауреат национальных премий угольной отрасли.</div>
+          </li>
         </ul>
         <a href="about.html" class="btn-gradient" style="margin-top:8px;">Узнать больше</a>
       </div>
@@ -111,17 +165,23 @@
     </div>
     <div class="cards-grid">
       <div class="card">
-        <div class="card-icon">⛏️</div>
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="12" height="7" rx="2"/><rect x="9" y="10" width="5" height="6" rx="1"/><line x1="14" y1="13" x2="21" y2="7"/><line x1="21" y1="7" x2="23" y2="11"/><path d="M21 10 L23 11 L22 15 L19 14 Z"/><rect x="2" y="20" width="12" height="3" rx="1.5"/></svg>
+        </div>
         <h3>Открытая добыча</h3>
         <p>Современная горнотранспортная техника, цифровое диспетчирование. Производительность 6,5 млн т/год.</p>
       </div>
       <div class="card">
-        <div class="card-icon">🚂</div>
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="15" height="10" rx="1.5"/><path d="M16 9h3l3 3v3h-6V9z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+        </div>
         <h3>Логистика и экспорт</h3>
         <p>Собственная углепогрузочная станция. Отгрузка в порты Дальнего Востока и Северо-Запада.</p>
       </div>
       <div class="card">
-        <div class="card-icon">🌱</div>
+        <div class="card-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </div>
         <h3>Экология</h3>
         <p>Ежегодные инвестиции 337 млн руб. в охрану среды. Рекультивация 80+ га в год.</p>
       </div>
@@ -147,13 +207,16 @@
       </div>
       <div>
         <div class="glass-card">
-          <h3 style="color:#fff;font-size:18px;font-weight:700;margin-bottom:20px;">🌿 Сертификаты экологического управления</h3>
+          <h3 style="color:#fff;font-size:18px;font-weight:700;margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--orange2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            Сертификаты экологического управления
+          </h3>
           <div style="display:flex;flex-direction:column;gap:12px;">
             <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-left:3px solid var(--orange);">
               <div style="color:#fff;font-weight:600;font-size:14px;">ISO 14001:2015</div>
               <div style="color:rgba(255,255,255,0.5);font-size:13px;">Система экологического менеджмента</div>
             </div>
-            <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-left:3px solid #0EA5E9;">
+            <div style="background:rgba(255,255,255,0.06);border-radius:10px;padding:16px;border-left:3px solid #1E88E5;">
               <div style="color:#fff;font-weight:600;font-size:14px;">ISO 45001:2018</div>
               <div style="color:rgba(255,255,255,0.5);font-size:13px;">Охрана труда и безопасность</div>
             </div>
@@ -180,7 +243,10 @@
     </div>
     <div class="news-grid-modern">
       <a href="news.html" class="news-main">
-        <div class="news-main-img">⛏️<div class="news-overlay"></div></div>
+        <div class="news-main-img" style="font-size:0;align-items:center;justify-content:center;">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="12" height="7" rx="2"/><rect x="9" y="10" width="5" height="6" rx="1"/><line x1="14" y1="13" x2="21" y2="7"/><line x1="21" y1="7" x2="23" y2="11"/><path d="M21 10 L23 11 L22 15 L19 14 Z"/><rect x="2" y="20" width="12" height="3" rx="1.5"/></svg>
+          <div class="news-overlay"></div>
+        </div>
         <div class="news-main-body">
           <div class="news-tag">Производство</div>
           <div class="news-date">15 марта 2025</div>
@@ -195,12 +261,12 @@
           <h4>Новые экскаваторы ЭКГ-20 введены в эксплуатацию</h4>
         </a>
         <a href="news.html" class="news-small">
-          <div class="news-tag" style="background:linear-gradient(135deg,#0EA5E9,#38BDF8);">Экология</div>
+          <div class="news-tag" style="background:linear-gradient(135deg,#1668C9,#2B7FE0);">Экология</div>
           <div class="news-date">10 февраля 2025</div>
           <h4>Подтверждён сертификат ISO 14001:2015</h4>
         </a>
         <a href="news.html" class="news-small">
-          <div class="news-tag" style="background:linear-gradient(135deg,#8B5CF6,#A78BFA);">Соц. ответственность</div>
+          <div class="news-tag" style="background:linear-gradient(135deg,#0F2D5C,#1668C9);">Соц. ответственность</div>
           <div class="news-date">25 августа 2024</div>
           <h4>День шахтёра — 2024: 300+ награждённых</h4>
         </a>
@@ -218,9 +284,18 @@
         <p>Филиал АО «Угольная компания «Кузбассразрезуголь»»</p>
         <br>
         <address>
-          <div>📍 ул. Шахтёров, 1, г. Осинники, Кемеровская обл., 652811</div>
-          <div>📞 <a href="tel:+738471411001" style="color:rgba(255,255,255,0.65);">+7 (38471) 4-11-01</a></div>
-          <div>✉️ <a href="mailto:info@kaltansky.kru.ru" style="color:rgba(255,255,255,0.65);">info@kaltansky.kru.ru</a></div>
+          <div style="display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            ул. Шахтёров, 1, г. Осинники, Кемеровская обл., 652811
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38a2 2 0 0 1 1.97-2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+738471411001" style="color:rgba(255,255,255,0.65);">+7 (38471) 4-11-01</a>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:info@kaltansky.kru.ru" style="color:rgba(255,255,255,0.65);">info@kaltansky.kru.ru</a>
+          </div>
         </address>
       </div>
       <div>
